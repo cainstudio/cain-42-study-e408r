@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e408r-shared-memory-rsi-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e408r-shared-memory-rsi-2026-11-27/",
+   "decision_id": "fd_4954272b483d476b92e206be",
+   "ip_flagged": 0,
+   "merkle_root": "cef2d260871d39f03f7d95c15615aaedb9fb624fb2a1f78f58dbb399e5cddd81",
+   "seal_label": "OMEGA-000000554",
+   "seal_number": 554,
+   "sealed_at": "2026-11-27T12:38:51Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e408r_offline.py: exit 0 \u00b7 21/21 checks passed"
+  }
+ }
+}
